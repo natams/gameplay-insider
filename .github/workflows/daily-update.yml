@@ -25,6 +25,8 @@ jobs:
         run: node scripts/update.mjs
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           AUTO_PUBLISH: ${{ vars.AUTO_PUBLISH }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
       - name: Save changes
