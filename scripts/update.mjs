@@ -1,7 +1,10 @@
 import fs from 'node:fs/promises';
 
 const ROOT=new URL('../content/',import.meta.url);
-const KEY=process.env.ANTHROPIC_API_KEY||'';
+const CLAUDE_KEY=process.env.ANTHROPIC_API_KEY||'';
+const GEMINI_KEY=process.env.GEMINI_API_KEY||'';
+const KEY=CLAUDE_KEY||GEMINI_KEY;
+const GEMINI_MODEL=process.env.GEMINI_MODEL||'gemini-flash-latest';
 const MODEL=process.env.CLAUDE_MODEL||'claude-sonnet-5-5';
 const AUTO_PUBLISH=(process.env.AUTO_PUBLISH||'true').toLowerCase()!=='false';
 const MAX_NEWS=80;
@@ -54,7 +57,15 @@ if(!r.ok)throw new Error(url+' '+r.status);
 return r.text();
 }
 
+async function gemini(prompt,max){
+const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,{method:'POST',headers:{'x-goog-api-key':GEMINI_KEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{maxOutputTokens:max*3,responseMimeType:'application/json'}}),signal:AbortSignal.timeout(120000)});
+if(!r.ok)throw new Error('Gemini API '+r.status+' '+(await r.text()).slice(0,300));
+const j=await r.json();
+return(j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');
+}
+
 async function claude(prompt,max=3000){
+if(!CLAUDE_KEY){const text=await gemini(prompt,max);const st=Math.min(...['[','{'].map(c=>{const i=text.indexOf(c);return i<0?Infinity:i}));return JSON.parse(text.slice(st,Math.max(text.lastIndexOf('}'),text.lastIndexOf(']'))+1))}
 const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'x-api-key':KEY,'anthropic-version':'2023-06-01','content-type':'application/json'},body:JSON.stringify({model:MODEL,max_tokens:max,messages:[{role:'user',content:prompt}]}),signal:AbortSignal.timeout(120000)});
 if(!r.ok)throw new Error('Claude API '+r.status+' '+(await r.text()).slice(0,300));
 const j=await r.json();
