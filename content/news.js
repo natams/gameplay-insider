@@ -11,15 +11,6 @@ window.NEWS_DATA={
    "url": "https://europeangaming.eu/portal/latest-news/2026/12/14/219821/flutter-tombola-paddy-power-sky-bingo/"
   },
   {
-   "date": "2026-12-12",
-   "label": "12 December 2026",
-   "tag": "Operators",
-   "title": "Left-behind towns to get youth clubs, libraries and access to green space in major reversal of austerity cuts",
-   "summary": "The Prime Minister has announced plans to provide austerity affected towns with youth clubs, libraries and green spaces by 2036.",
-   "source": "GOV.UK",
-   "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts"
-  },
-  {
    "date": "2026-12-11",
    "label": "11 December 2026",
    "tag": "Tax",
@@ -63,15 +54,6 @@ window.NEWS_DATA={
    "summary": "The Betting and Gaming Council warned that the Joshua and Fury bout could produce one million pounds for illegal gambling operators, while Entain questioned a related sponsorship.",
    "source": "iGaming Business",
    "url": "https://igamingbusiness.com/igaming/joshua-fury-fight-generate-1-million-for-uk-black-market-bgc/"
-  },
-  {
-   "date": "2026-12-11",
-   "label": "11 December 2026",
-   "tag": "Operators",
-   "title": "FDJ United to withdraw ZEbet and ZEturf brands from Dutch market in 2027",
-   "summary": "FDJ United plans to pull its ZEbet and ZEturf operations from the Netherlands next year while continuing to operate via Unibet.",
-   "source": "iGaming Business",
-   "url": "https://igamingbusiness.com/legal-compliance/fdj-united-zebet-zeturf-netherlands/"
   },
   {
    "date": "2026-12-11",
@@ -180,15 +162,6 @@ window.NEWS_DATA={
    "summary": "The Secretary of State has appointed two new trustees and extended the terms of two existing members at The National Lottery Community Fund.",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
-  },
-  {
-   "date": "2026-12-07",
-   "label": "7 December 2026",
-   "tag": "Product",
-   "title": "British Museum Trustee, Society of Antiquaries Appointment",
-   "summary": "Professor Robert Bewley has been appointed as a British Museum Trustee for four years starting in December 2026.",
-   "source": "GOV.UK",
-   "url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
   },
   {
    "date": "2026-12-07",
