@@ -1,6 +1,141 @@
 window.NEWS_DATA={
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Product",
+   "title": "Flutter moves Paddy Power Bingo and Sky Bingo onto tombola’s platform",
+   "summary": "Flutter has transitioned Paddy Power Bingo and Sky Bingo to tombola technology, integrating them into a single player pool.",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/14/219821/flutter-tombola-paddy-power-sky-bingo/"
+  },
+  {
+   "date": "2026-12-12",
+   "label": "12 December 2026",
+   "tag": "Operators",
+   "title": "Left-behind towns to get youth clubs, libraries and access to green space in major reversal of austerity cuts",
+   "summary": "The Prime Minister has announced plans to provide austerity affected towns with youth clubs, libraries and green spaces by 2036.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Tax",
+   "title": "What is the story behind Flutter’s $1.2bn tax disputes?",
+   "summary": "Flutter Entertainment faces potential tax liabilities totalling 1.2 billion dollars across four key international markets in 2027.",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/featurednews/2026/12/11/flutter-tax-disputes-story/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Takeovers",
+   "title": "Predictor hires 888 and Hard Rock veteran to scale media-linked markets",
+   "summary": "Predictor has appointed industry veteran Noam Klivitzky to oversee customer acquisition and engagement whilst expanding media partnerships.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/people/predictor-hires-888-hard-rock-veteran-scale-media-linked-markets/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Operators",
+   "title": "British Heart Foundation’s ‘flutter’ wordplay fails to win over ASA in lottery ad ruling",
+   "summary": "The advertising regulator ruled against a British Heart Foundation radio promotion following complaints regarding irresponsible associations with gambling.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/marketing-affiliates/british-heart-foundations-flutter-wordplay-asa-lottery-ad/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Product",
+   "title": "Allwyn offers Apple Pay for the first time in UK National Lottery history",
+   "summary": "Allwyn has introduced Apple Pay for the UK National Lottery, with the payment method generating nearly a quarter of online deposits on its launch day.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/tech-innovation/apple-pay-accounts-almost-quarter-of-uk-national-lottery-online-deposits-launch-day/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Operators",
+   "title": "Joshua-Fury fight could generate £1 million for UK black market, BGC warns",
+   "summary": "The Betting and Gaming Council warned that the Joshua and Fury bout could produce one million pounds for illegal gambling operators, while Entain questioned a related sponsorship.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/igaming/joshua-fury-fight-generate-1-million-for-uk-black-market-bgc/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Operators",
+   "title": "FDJ United to withdraw ZEbet and ZEturf brands from Dutch market in 2027",
+   "summary": "FDJ United plans to pull its ZEbet and ZEturf operations from the Netherlands next year while continuing to operate via Unibet.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/legal-compliance/fdj-united-zebet-zeturf-netherlands/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Takeovers",
+   "title": "Bet365 Founder Denise Coates Revealed as $311M Naples Estate Buyer",
+   "summary": "Bet365 founder Denise Coates has been revealed as the buyer of adjoining Florida properties worth 311 million dollars.",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/bet365s-denise-coates-revealed-as-311m-naples-estate-buyer/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Product",
+   "title": "Over £1M Expected in Illegal Bets on Joshua-Fury Fight, BGC Warns",
+   "summary": "The Betting and Gaming Council warns that unlicensed bookmakers could take over one million pounds in UK bets on the Joshua versus Fury fight.",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/over-1m-expected-in-illegal-bets-on-joshua-fury-fight-bgc-warns/"
+  },
+  {
+   "date": "2026-12-11",
+   "label": "11 December 2026",
+   "tag": "Takeovers",
+   "title": "IG Group completes Underdog deal as it readies UK prediction markets",
+   "summary": "IG Group has concluded its acquisition of an American prediction markets company ahead of its departure from the FTSE 100 index.",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/11/219732/ig-group-underdog-acquisition-completed/"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 December 2026",
+   "tag": "Enforcement",
+   "title": "After years of AML failures: Entain hit with AU$185m penalty",
+   "summary": "Entain has accepted an anti money laundering settlement of 185 million Australian dollars, with chief executive Stella David highlighting enhanced compliance measures.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/legal-compliance/entain-officially-au185m-penalty-over-years-anti-money-laundering/"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 December 2026",
+   "tag": "Product",
+   "title": "Entain Paid Suspected Criminal A$650K to Recruit More Gamblers to Its Sportsbooks",
+   "summary": "Entain paid a suspected gang member nearly 650,000 Australian dollars to attract new bettors to its Australian operations despite prior money laundering concerns.",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/entain-paid-suspected-criminal-650k-to-recruit-more-gamblers-to-its-sportsbooks/"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 December 2026",
+   "tag": "Enforcement",
+   "title": "Entain’s $123M Money Laundering Penalty Approved by Australian Court",
+   "summary": "An Australian court has approved the finalisation of a 185 million Australian dollar anti money laundering settlement between Entain and AUSTRAC.",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/entains-123m-money-laundering-penalty-approved-by-australian-court/"
+  },
+  {
+   "date": "2026-12-10",
+   "label": "10 December 2026",
+   "tag": "Product",
+   "title": "Exclusive: Jake Ferguson Speaks Out on Brian Schottenheimer Hot Seat Rumors",
+   "summary": "Dallas Cowboys player Jake Ferguson has addressed rumours concerning Brian Schottenheimer during a challenging NFL campaign.",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/exclusive-jake-ferguson-gets-real-on-brian-schottenheimer/"
+  },
   {
    "date": "2026-12-10",
    "label": "December 2026",
@@ -9,6 +144,60 @@ window.NEWS_DATA={
    "summary": "Bally's Intralot now has every regulatory and antitrust clearance it needs to buy Evoke, the owner of William Hill, 888 and Mr Green. A Gibraltar court hearing on 14 December is the final step, and the deal is expected to complete on 1 January 2027.",
    "source": "Casino.org",
    "url": "https://www.casino.org/news/ballys-intralots-328m-evoke-takeover-set-to-complete-on-new-years-day/"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "9 December 2026",
+   "tag": "Tax",
+   "title": "BGC rejects lottery “subsidy” claim as Lotteries Council pushes for harm-based levy",
+   "summary": "The Betting and Gaming Council has dismissed assertions that charity lotteries subsidise commercial operators amidst discussions over a harm based levy.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/finance/bgc-rejects-lottery-subsidy-claim-as-lotteries-council-pushes-for-harm-based-levy/"
+  },
+  {
+   "date": "2026-12-08",
+   "label": "8 December 2026",
+   "tag": "Operators",
+   "title": "Another Conservative staffer pleads guilty to betting on 2024 UK general election date",
+   "summary": "A former consultant for Conservative Party headquarters has pleaded guilty to cheating in connection with wagers on the 2024 general election date.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/legal-compliance/conservative-staffer-pleads-guilty-betting-2024-uk-general-election/"
+  },
+  {
+   "date": "2026-12-08",
+   "label": "8 December 2026",
+   "tag": "Regulation",
+   "title": "Entain protests Stake’s sponsorship of boxer Anthony Joshua",
+   "summary": "Entain has raised objections regarding Stake sponsoring Anthony Joshua because the firm lacks a Gambling Commission licence to accept British bets.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/marketing-affiliates/entain-protests-stakes-sponsorship-of-boxer-anthony-joshua/"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "7 December 2026",
+   "tag": "Product",
+   "title": "Board Appointments to The National Lottery Community Fund",
+   "summary": "The Secretary of State has appointed two new trustees and extended the terms of two existing members at The National Lottery Community Fund.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "7 December 2026",
+   "tag": "Product",
+   "title": "British Museum Trustee, Society of Antiquaries Appointment",
+   "summary": "Professor Robert Bewley has been appointed as a British Museum Trustee for four years starting in December 2026.",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/british-museum-trustee-society-of-antiquaries-appointment"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "7 December 2026",
+   "tag": "Operators",
+   "title": "New South Wales communities to receive AU$6.6 million from gaming machines despite grant scrutiny",
+   "summary": "Communities in New South Wales will receive 6.6 million Australian dollars from gaming machine funding while the grant scheme undergoes government review.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/legal-compliance/new-south-wales-communities-to-receive-6-6-million-from-gaming-machines-despite-grant-scrutiny/"
   },
   {
    "date": "2026-12-07",
