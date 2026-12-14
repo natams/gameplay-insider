@@ -58,7 +58,7 @@ return r.text();
 }
 
 async function gemini(prompt,max){
-const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,{method:'POST',headers:{'x-goog-api-key':GEMINI_KEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{maxOutputTokens:max*3,responseMimeType:'application/json'}}),signal:AbortSignal.timeout(120000)});
+const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,{method:'POST',headers:{'x-goog-api-key':GEMINI_KEY,'content-type':'application/json'},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{maxOutputTokens:Math.max(8192,max*4),responseMimeType:'application/json'}}),signal:AbortSignal.timeout(120000)});
 if(!r.ok)throw new Error('Gemini API '+r.status+' '+(await r.text()).slice(0,300));
 const j=await r.json();
 return(j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');
@@ -93,7 +93,8 @@ try{const items=parseFeed(await getText(f.url),f);all.push(...items);console.log
 catch(e){console.log('Skipped',f.name,e.message)}
 }
 const cutoff=Date.now()-1000*60*60*24*10;
-return all.filter(i=>(i.uk||UK.test(i.title+' '+i.desc))&&new Date(i.date).getTime()>cutoff);
+const GAMB=/\b(gambl|betting|bet|bookmaker|casino|slot|lotter|wager|igaming|sportsbook|bingo|poker)/i;
+return all.filter(i=>{const lead=i.title+' '+i.desc.slice(0,220);if(i.uk)return GAMB.test(lead)&&new Date(i.date).getTime()>cutoff;return UK.test(lead)&&!/\b(Dutch|Netherlands|Brazil|Ontario|Spain|Italy|Germany|Sweden|Denmark|France|US|U\.S\.|America|Australia|India|Philippines|Africa|Kenya|Nigeria)\b/.test(i.title)&&new Date(i.date).getTime()>cutoff});
 }
 
 async function summarise(items){
@@ -111,7 +112,8 @@ return items.map((i,n)=>nodash((out.find(o=>o.n===n)||{}).summary||''));
 }
 
 async function writePost(items,posts){
-if(!KEY||items.length<3)return null;
+if(!KEY){console.log('No API key');return null}
+if(items.length<3){console.log('Only',items.length,'UK stories, need 3');return null}
 const recent=posts.slice(0,15).map(p=>p.title);
 const src=items.slice(0,12).map(i=>({title:i.title,url:i.url,source:i.source,date:i.date,text:i.desc}));
 const p=await claude(`You are the editor of GamePlay Insider, an independent UK gambling news and explainer site for adults in Great Britain.
@@ -132,11 +134,12 @@ Return only JSON with these keys:
 
 Sources:
 ${JSON.stringify(src)}`,4000);
+if(!p||!p.title||!p.body)throw new Error('Post response was missing a title or body');
 const okUrls=new Set(src.map(s=>s.url));
 const today=new Date().toISOString().slice(0,10);
 let slug=slugify(p.title)||'post-'+today;
 if(posts.some(x=>x.slug===slug))slug+='-'+today;
-return{slug,date:today,tag:p.tag||'Operators',title:nodash(p.title),excerpt:nodash(p.excerpt),body:cleanHtml(p.body),sources:(p.sources||[]).filter(s=>okUrls.has(s.url)).map(s=>({title:nodash(s.title),url:s.url})),ai:true};
+return{slug,date:today,tag:p.tag||'Operators',title:nodash(p.title),excerpt:nodash(p.excerpt),body:cleanHtml(p.body),sources:(()=>{let l=(p.sources||[]).filter(s=>s&&okUrls.has(s.url)).map(s=>({title:nodash(s.title||s.url),url:s.url}));if(!l.length)l=src.slice(0,3).map(s=>({title:nodash(s.title),url:s.url}));return l})(),ai:true};
 }
 
 async function main(){
@@ -153,6 +156,9 @@ seen.add(i.url);titles.add(i.title.toLowerCase());add.push(i);
 let sums=add.map(()=>'');
 try{sums=await summarise(add.slice(0,30))}catch(e){console.log('Summaries skipped:',e.message)}
 const newItems=add.map((i,n)=>({date:i.date,label:label(i.date),tag:tagFor(i.title+' '+i.desc),title:nodash(i.title),summary:sums[n]||'',source:i.source,url:i.url}));
+const FOREIGN=/\b(Dutch|Netherlands|Brazil|Ontario|Spain|Italy|Germany|Sweden|Denmark|France|US|U\.S\.|America|Australia|India|Philippines|Africa|Kenya|Nigeria)\b/;
+const GAMB2=/\b(gambl|betting|bet|bookmaker|casino|slot|lotter|wager|igaming|sportsbook|bingo|poker)/i;
+news.items=news.items.filter(i=>i.source==='GOV.UK'?GAMB2.test(i.title+' '+(i.summary||'')):!FOREIGN.test(i.title));
 news.items=[...newItems,...news.items].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,MAX_NEWS);
 news.updated=new Date().toISOString().slice(0,10);
 await writeJSON('news.js',news);
@@ -160,7 +166,8 @@ console.log('News added:',newItems.length);
 const today=news.updated;
 if(posts.posts.some(p=>p.date===today&&p.ai)){console.log('Post already written today');return}
 try{
-const post=await writePost(fresh.sort((a,b)=>b.date.localeCompare(a.date)),posts.posts);
+const pool=fresh.length>=3?fresh:[...fresh,...news.items.slice(0,12).map(n=>({title:n.title,url:n.url,source:n.source,date:n.date,desc:n.summary||''}))];
+const post=await writePost(pool.sort((a,b)=>b.date.localeCompare(a.date)),posts.posts);
 if(!post){console.log('No post written (no API key or not enough news)');return}
 if(!post.sources.length)throw new Error('Post had no valid sources, not saved');
 if(AUTO_PUBLISH){posts.posts.unshift(post);await writeJSON('posts.js',posts);console.log('Published:',post.title)}
