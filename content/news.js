@@ -1,6 +1,96 @@
 window.NEWS_DATA={
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "date": "2026-12-15",
+   "label": "15 December 2026",
+   "tag": "Operators",
+   "title": "Entain lambasted over “aggressive” New Zealand marketing plans",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/marketing/2026/12/15/entain-lambasted-over-aggressive-new-zealand-marketing-plans/"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "15 December 2026",
+   "tag": "Product",
+   "title": "Genting Sets 2027 Opening for Casino at London’s Historic Trocadero",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/genting-sets-2027-opening-for-casino-at-londons-historic-trocadero/"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "15 December 2026",
+   "tag": "Enforcement",
+   "title": "Gibraltar court sanctions Bally’s Intralot takeover of Evoke ahead of 1 January",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/15/219907/evoke-ballys-intralot-gibraltar-court-sanction/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Enforcement",
+   "title": "Bally’s Intralot’s deal for evoke WILL go ahead after Gibraltar’s approval",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/14/evoke-ballys-pass-hurdle/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Enforcement",
+   "title": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
+   "summary": "",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Product",
+   "title": "Golden Entertainment Dropping William Hill for Boomer’s Sportsbook",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/golden-entertainment-dropping-william-hill-for-boomers-sportsbook/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Product",
+   "title": "FanDuel CEO Says Company Is Exploring Digital Card Rips",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/fanduel-ceo-says-company-is-examining-digital-rips-space/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Product",
+   "title": "Winvia Sells Romanian Gambling Business for £155M to Focus on UK Prize Draws",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/winvia-sells-romanian-gambling-business-for-155m-to-focus-on-uk-prize-draws/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Takeovers",
+   "title": "Winvia agrees €185.4m sale of Romanian online gaming business to EMMA Capital",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/14/219881/winvia-romania-sale-emma-capital/"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "14 December 2026",
+   "tag": "Product",
+   "title": "Lottery odds: Every European lottery compared",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/lottery-odds/"
+  },
   {
    "date": "2026-12-14",
    "label": "14 December 2026",
