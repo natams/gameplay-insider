@@ -2,6 +2,15 @@ window.NEWS_DATA={
  "updated": "2026-12-16",
  "items": [
   {
+   "date": "2026-12-16",
+   "label": "16 December 2026",
+   "tag": "Takeovers",
+   "title": "5 supplier deals: ThrillTech-Entain, Yggdrasil-bet365, Avanti-AdmiralBet and more",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/16/220050/supplier-deals-entain-bet365-admiralbet-soccerbet/"
+  },
+  {
    "date": "2026-12-15",
    "label": "15 December 2026",
    "tag": "Operators",
