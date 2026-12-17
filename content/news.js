@@ -1,6 +1,33 @@
 window.NEWS_DATA={
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "date": "2026-12-17",
+   "label": "17 December 2026",
+   "tag": "Takeovers",
+   "title": "STS and SuperSport to revamp live sports coverage",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/17/sts-supersport-live-sports/"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "17 December 2026",
+   "tag": "Product",
+   "title": "FDJ United wins five Finnish licences for Unibet, 32Red and three local brands",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/17/220128/fdj-united-finland-licences/"
+  },
+  {
+   "date": "2026-12-16",
+   "label": "16 December 2026",
+   "tag": "Product",
+   "title": "DraftKings, FanDuel Could Trim Prediction Market Spending if Supreme Court Intervenes",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/draftkings-fanduel-could-trim-prediction-market-spending/"
+  },
   {
    "date": "2026-12-16",
    "label": "16 December 2026",

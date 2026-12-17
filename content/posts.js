@@ -1,6 +1,33 @@
 window.POSTS_DATA={
  "posts": [
   {
+   "slug": "genting-casino-plans-and-major-shifts-across-uk-operators",
+   "date": "2026-12-17",
+   "tag": "Operators",
+   "title": "Genting casino plans and major shifts across UK operators",
+   "excerpt": "From a new Genting venue at London Trocadero to digital payment changes at the National Lottery, here is what recent operator developments mean for British players.",
+   "body": "<p>The UK gambling market continues to see notable shifts across physical venues, digital platforms, and corporate ownership. For British consumers, keeping track of these changes helps explain how the sector operates, where capital is invested, and how everyday services are evolving. From major leisure developments in central London to new ways of purchasing lottery tickets online, operators are adjusting their offerings to meet modern customer habits.</p><h2>New venue investments in central London</h2><p>Malaysian casino giant Genting has announced significant plans for a major presence in the capital. The company is eyeing an October 2027 opening for a forty million pound casino and entertainment complex at the historic London Trocadero. The Trocadero site was once celebrated as one of the most popular tourist attractions in the British capital.</p><p>This project represents a substantial financial commitment of forty million pounds, which equals fifty two million US dollars. Genting announced on a Monday that recruitment is already underway to staff the new complex. In total, the venue is expected to employ more than three hundred and fifty people.</p><p>For visitors and local players, the opening of such a venue in 2027 will create a fresh entertainment hub in the heart of London. It shows that large international operators still view land based gaming premises in Britain as viable destinations, even as online gaming continues to grow in popularity.</p><h2>Digital lottery payments and brand buyouts</h2><p>Changes are also arriving rapidly in the digital sphere, especially for the millions of people who play national games. Operator Allwyn has introduced Apple Pay for the first time in the history of the UK National Lottery. This update provides online players with a widely used mobile payment method to fund their accounts directly from supported devices.</p><p>The impact of this payment addition was immediate. Allwyn stated that Apple Pay accounted for almost a quarter of all UK National Lottery online deposits on its launch day. For ordinary players, this shift means greater convenience and a modern checkout process when participating in lottery draws online.</p><p>At the corporate level, operator ownership is also undergoing restructuring. The Gibraltar Supreme Court has sanctioned the acquisition of Evoke by Bally’s Intralot. This legal approval brings the established betting brands of Evoke into the portfolio of Bally’s Intralot. The group is carrying out this transaction as part of a more ambitious international strategy, altering the corporate structure behind several familiar betting brands.</p><h2>Licensed operators and player safety</h2><p>As operators invest and evolve, industry discussions continue regarding the boundary between licensed services and unregulated alternatives. The Betting and Gaming Council, known as the BGC, issued a warning regarding high profile sporting events. Specifically, the BGC warned that the boxing fight between Anthony Joshua and Tyson Fury could generate one million pounds for the UK black market.</p><p>Concerns around unlicensed gambling also surfaced through sports partnerships. Operator Entain raised questions over the sponsorship of Anthony Joshua by Stake.com, noting that the betting site is not licensed in the UK.</p><p>For consumers in Great Britain, these developments highlight the importance of choosing properly licensed services. Regulated UK operators must comply with domestic rules designed to protect consumers, whereas unlicensed black market sites operate completely outside of domestic oversight. Understanding these distinctions allows players to make informed decisions about where they place their bets and spend their money.</p>",
+   "sources": [
+    {
+     "title": "Genting Sets 2027 Opening for New Casino at London’s Historic Trocadero",
+     "url": "https://www.casino.org/news/genting-sets-2027-opening-for-casino-at-londons-historic-trocadero/"
+    },
+    {
+     "title": "Allwyn offers Apple Pay for the first time in UK National Lottery history",
+     "url": "https://igamingbusiness.com/tech-innovation/apple-pay-accounts-almost-quarter-of-uk-national-lottery-online-deposits-launch-day/"
+    },
+    {
+     "title": "Gibraltar Supreme Court sanctions Bally’s Intralot acquisition of Evoke",
+     "url": "https://igamingbusiness.com/strategy/supreme-court-sanctions-ballys-intralot-acquisition-evoke/"
+    },
+    {
+     "title": "Joshua-Fury fight could generate £1 million for UK black market, BGC warns",
+     "url": "https://igamingbusiness.com/igaming/joshua-fury-fight-generate-1-million-for-uk-black-market-bgc/"
+    }
+   ],
+   "ai": true
+  },
+  {
    "slug": "bonus-rules",
    "date": "2026-12-13",
    "tag": "Bonuses",
