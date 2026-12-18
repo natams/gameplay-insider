@@ -1,6 +1,60 @@
 window.NEWS_DATA={
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Operators",
+   "title": "What could the Canadian lottery lawsuit mean for bet365?",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/18/bet365-canada-lawsuit/"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Market data",
+   "title": "Comment: Is Andy Burnham at all aware of the state of UK gambling?",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/features/comment/2026/12/18/burnham-uk-gambling/"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Product",
+   "title": "UK minister keeps football shirt gambling sponsorship under review",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/18/220189/uk-football-shirt-gambling-sponsorship-review/"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "17 December 2026",
+   "tag": "Operators",
+   "title": "Two Trustees extended to the National Heritage Memorial Fund and The National Lottery Heritage Fund",
+   "summary": "",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/two-trustees-extended-to-the-national-heritage-memorial-fund-and-the-national-lottery-heritage-fund"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "17 December 2026",
+   "tag": "Regulation",
+   "title": "British Gambling Commission revisits plans to simplify regulatory panels",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/igaming/2026/12/17/gambling-commission-panels/"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "17 December 2026",
+   "tag": "Operators",
+   "title": "NHS seeks ‘gambling lived experience function’ independent from industry",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/social-responsibility/2026/12/17/nhs-dhsc-lived-experience/"
+  },
   {
    "date": "2026-12-17",
    "label": "17 December 2026",
