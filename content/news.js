@@ -1,6 +1,33 @@
 window.NEWS_DATA={
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Operators",
+   "title": "Flutter’s tombola smashes Breast Cancer Now fundraising targets",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/europe/uk/2026/12/18/tombola-breast-cancer-now/"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Operators",
+   "title": "Good causes keep UK National Lottery winners playing after jackpots, says Allwyn",
+   "summary": "",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/lottery/good-causes-uk-national-lottery-winners-playing-after-reports-allwyn/"
+  },
+  {
+   "date": "2026-12-18",
+   "label": "18 December 2026",
+   "tag": "Enforcement",
+   "title": "EU iGaming weekly: Austria passes reform, Evoke deal cleared, FDJ United wins Finland",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/18/220233/eu-igaming-weekly-austria-evoke-fdj-united-italy/"
+  },
   {
    "date": "2026-12-18",
    "label": "18 December 2026",
